@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile To-Do UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <!-- Screen 1: Task List -->
+    <section id="screen-home" class="screen active">
+      <header class="topbar">
+        <div class="brand">
+          <img src="assets/avatar.svg" alt="App icon" class="avatar" />
+          <div>
+            <h1>My Tasks</h1>
+            <p class="subtitle">Module 02 • UI & Navigation</p>
+          </div>
+        </div>
+        <button id="go-add" class="btn-primary">+ Add</button>
+      </header>
+
+      <div class="chips" id="category-filters">
+        <button class="chip active" data-cat="All">All</button>
+        <button class="chip" data-cat="Study">Study</button>
+        <button class="chip" data-cat="App Dev">App Dev</button>
+        <button class="chip" data-cat="Personal">Personal</button>
+      </div>
+
+      <ul id="task-list" class="card-list"></ul>
+      <p id="empty-state" class="empty">No tasks in this category yet.</p>
+    </section>
+
+    <!-- Screen 2: Add Task -->
+    <section id="screen-add" class="screen">
+      <header class="topbar">
+        <button id="back-home" class="btn-ghost">← Back</button>
+        <h2>New Task</h2>
+        <span></span>
+      </header>
+
+      <form id="task-form" class="form-card" novalidate>
+        <label for="task-title">Task Title *</label>
+        <input id="task-title" type="text" placeholder="e.g., Revise matrix rank notes" maxlength="80" />
+
+        <label for="task-category">Category</label>
+        <select id="task-category">
+          <option value="Study">Study</option>
+          <option value="App Dev">App Dev</option>
+          <option value="Personal">Personal</option>
+        </select>
+
+        <label for="task-notes">Notes (optional)</label>
+        <textarea id="task-notes" rows="3" placeholder="Short reminder..."></textarea>
+
+        <p id="form-error" class="error" role="alert"></p>
+        <button type="submit" class="btn-primary full">Save Task</button>
+      </form>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
