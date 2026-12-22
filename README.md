@@ -14,4 +14,4 @@ Built for **Codomax Digital Internship — Module 02: UI Development & Navigatio
 - `screenshots/add-task.png`
 
 ## LinkedIn Post
-`[Paste your Module 02 LinkedIn post URL here]`
+https://lnkd.in/p/d_t9krqa
